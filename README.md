@@ -1,4 +1,4 @@
-
+<img width="822" height="517" alt="image" src="https://github.com/user-attachments/assets/d5664f00-b80b-4316-8fbb-e2bc77c062ac" /><img width="802" height="481" alt="image" src="https://github.com/user-attachments/assets/8dfd2352-790e-4188-8230-33a60c49d7d0" />
 
 Данный репозиторий это сборник заданий ,который включает сразу несколько программ с разными функциями (игры ,калькулятор).
 
@@ -84,6 +84,25 @@
 
 7 задание 
 создание текстового документа с содержимым, которое вводится в textbox на форме.
+
+<img width="1012" height="497" alt="image" src="https://github.com/user-attachments/assets/f597ba41-7610-4578-8141-bc0039bd2bc9" />
+
+<img width="859" height="490" alt="image" src="https://github.com/user-attachments/assets/deeae28b-1568-43b2-97c1-2996de764111" />
+
+<img width="825" height="492" alt="image" src="https://github.com/user-attachments/assets/bb743080-16a4-44af-b33f-2ec77d9ae83a" />
+
+
+
+8 задание
+калькулятор
+
+<img width="802" height="481" alt="image" src="https://github.com/user-attachments/assets/b1b16366-ded8-4081-9504-da102981d8c7" />
+
+
+<img width="822" height="517" alt="image" src="https://github.com/user-attachments/assets/eb3a6ad6-0338-4957-b69c-085a439f3bea" />
+
+
+
 
 
 
