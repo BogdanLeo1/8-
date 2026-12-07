@@ -1,4 +1,3 @@
-<img width="822" height="517" alt="image" src="https://github.com/user-attachments/assets/d5664f00-b80b-4316-8fbb-e2bc77c062ac" /><img width="802" height="481" alt="image" src="https://github.com/user-attachments/assets/8dfd2352-790e-4188-8230-33a60c49d7d0" />
 
 Данный репозиторий это сборник заданий ,который включает сразу несколько программ с разными функциями (игры ,калькулятор).
 
